@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<EmbeddedProfile xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ToolchainID>com.visualgdb.arm-eabi</ToolchainID>
+  <ToolchainVersion>
+    <GCC>15.2.1</GCC>
+    <GDB>17.2</GDB>
+    <Revision>2</Revision>
+  </ToolchainVersion>
+  <BspID>com.sysprogs.arm.stm32l0</BspID>
+  <BspVersion>1.12.0</BspVersion>
+  <McuID>STM32L052R8</McuID>
+  <MCUDefinitionFile>STM32L0xxxx/DeviceDefinitions/stm32l052xx.xml</MCUDefinitionFile>
+  <MCUProperties>
+    <Entries />
+  </MCUProperties>
+  <BSPSourceFolderName>Device-specific files</BSPSourceFolderName>
+  <MCUMakFile>stm32.mak</MCUMakFile>
+  <ReferencedFrameworks />
+  <FrameworkProperties>
+    <Entries />
+  </FrameworkProperties>
+  <TestFrameworkProperties>
+    <Entries />
+  </TestFrameworkProperties>
+</EmbeddedProfile>

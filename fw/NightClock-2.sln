@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12511.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{803FD0C6-D64E-4E16-9DC3-1DAEC859A3D2}") = "NightClock-2", "NightClock-2\NightClock-2.vgdbcmake", "{ED0434A2-4316-4BC5-8AE1-B6A8ED5D2458}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|VisualGDB = Debug|VisualGDB
+		Release|VisualGDB = Release|VisualGDB
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED0434A2-4316-4BC5-8AE1-B6A8ED5D2458}.Debug|VisualGDB.ActiveCfg = Debug|VisualGDB
+		{ED0434A2-4316-4BC5-8AE1-B6A8ED5D2458}.Debug|VisualGDB.Build.0 = Debug|VisualGDB
+		{ED0434A2-4316-4BC5-8AE1-B6A8ED5D2458}.Release|VisualGDB.ActiveCfg = Release|VisualGDB
+		{ED0434A2-4316-4BC5-8AE1-B6A8ED5D2458}.Release|VisualGDB.Build.0 = Release|VisualGDB
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CDCEB98-8E9B-4C52-8993-F7EFAE65DD41}
+	EndGlobalSection
+EndGlobal

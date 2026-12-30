@@ -1,0 +1,22 @@
+# Temporary files
+*.000
+*.bak
+*.bck
+\~*
+\#*
+*.tmp
+
+# Build output and IDE state
+.vs
+build
+.visualgdb
+bin
+obj
+# Per-developer IDE and project state
+*.user
+
+# Board design sources are not published in this repository.
+schematic/
+*.kicad_sch
+*.kicad_pcb
+*.kicad_pro
